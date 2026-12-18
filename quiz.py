@@ -9,7 +9,7 @@ def math_quiz():
         num1 = random.randint(1, 20) #Sets value of num1 to a random int between 1-20
         num2 = random.randint(1, 20)#Sets value of num2 to a random int between 1-20
 
-        print("What is", num1, "+", num2) #Displays
+        print("What is", num1, "+", num2)
         answer = input("Answer: ") #Sets answer as the users input
 
         while not answer.isdigit():#Checks if the answer given does not contain numerical from 0-9
