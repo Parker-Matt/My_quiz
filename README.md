@@ -8,7 +8,7 @@ This is a three round quiz, the subjects being:
 - English - Multiple choice spelling questions
 - Geography - Single answer capital city questions
 
-There are 5 rounds with a total score of 15/15
+There are 3 rounds with a total score of 15/15
 
 # User Documentation
 
