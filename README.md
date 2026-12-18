@@ -64,7 +64,7 @@ Answer five capital city quesstions. Type the name of the capital city you think
 
 ## Scoring
 
-Each correct answer awards one point
+Each correct answer awards one point.
 At the end of the quiz, your score will be displayed for each round and the overall score for the whole quiz
 
 Example:
@@ -84,8 +84,7 @@ Total score: 12 / 15
 
 The quiz has been made using Python 3
 
-The program uses the `random` module
-No other modules or packages are needed
+The program uses the `random` module. No other modules or packages are needed
 
 ## File Structure
 
