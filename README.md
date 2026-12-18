@@ -22,7 +22,7 @@ There are 3 rounds with a total score of 15/15
 ## Installing Python
 
 1. Visit (https://www.python.org/downloads/)
-2. Download Python 3 for your operating system
+2. Download Python 3 for the correct OS
 3. Run the installer
 5. Complete the installation
 
