@@ -30,7 +30,7 @@ To check that you have python installed, open a
 command prompt or terminal and enter:
 
 ```bash
-python --version
+python --version or python3 --version
 ```
 
 ## Downloading the quiz
