@@ -52,18 +52,15 @@ python --version
 
 ### Round 1 - Math
 
-Answer five randomly generated addition questions
-Type a whole number and press **Enter**
+Answer five randomly generated addition questions. Type a whole number and press **Enter**
 
 ### Round 2 - English
 
-Answer five multiple choice spelling questions
-Type A, B or C and press **Enter**
+Answer five multiple choice spelling questions. Type A, B or C and press **Enter**
 
 ### Round 3 - Geography
 
-Answer five capital city quesstions
-Type the name of the capital city you think is correct and press **Enter**
+Answer five capital city quesstions. Type the name of the capital city you think is correct and press **Enter**
 
 ## Scoring
 
