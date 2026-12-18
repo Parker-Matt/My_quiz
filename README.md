@@ -39,7 +39,7 @@ python --version or python3 --version
 2. Select the green **Code** button
 3. Select **Download ZIP**
 4. Extract the downloaded .zip file
-5. Make sure the all the files are in the same folder if moving it
+5. Make sure the all the files are in the same folder if moving it from the extracted folder
 
 ## Running the Program
 
